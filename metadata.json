@@ -1,0 +1,27 @@
+{
+  "name": "journalbeat",
+  "version": "1.0.0",
+  "author": "Denis Zheleztsov",
+  "summary": "configure Journald on RHEL 7.",
+  "license": "BSD",
+  "source": "https://gitlab.wgdp.io/midi/journald-puppet",
+  "project_page": "https://gitlab.wgdp.io/midi/journald-puppet",
+  "issues_url": "https://gitlab.wgdp.io/midi/journald-puppet/issues",
+  "operatingsystem_support": [
+    {
+      "operatingsystem": "RedHat",
+      "operatingsystemrelease": [
+        "7"
+      ]
+    },
+    {
+      "operatingsystem": "CentOS",
+      "operatingsystemrelease": [
+        "7"
+      ]
+    }
+  ],
+  "dependencies": [
+    {"name":"puppetlabs/stdlib","version_requirement":">= 2.2.0 <5.0.0"}
+  ]
+}

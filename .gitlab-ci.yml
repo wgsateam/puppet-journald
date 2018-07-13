@@ -1,0 +1,16 @@
+image: ruby
+
+before_script:
+  - gem install puppet -v 4.10.4
+  - gem install puppet-strings
+  - gem install rgen
+
+pages:
+  script:
+    - puppet strings manifests/*.pp manifests/**/*.pp
+    - mv doc public
+  artifacts:
+    paths:
+      - public
+  only:
+  - master
