@@ -7,7 +7,7 @@ class journald::configure inherits ::journald {
   file { '/var/log/journal':
     ensure => directory,
     mode   => '2755',
-    group  => "${journald::journald_storage_user}",
+    group  => $journald::journald_storage_group,
     notify => Service['systemd-journald'],
   }
 
