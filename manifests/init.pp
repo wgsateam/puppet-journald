@@ -4,7 +4,7 @@
 #
 #
 class journald (
-  Boolean  $storage_persistant     = $::journald::params::storage_persistant,
+  Boolean  $storage_persistent     = $::journald::params::storage_persistent,
   Boolean  $forward_to_syslog      = $::journald::params::forward_to_syslog,
   Boolean  $compress               = $::journald::params::compress,
   String   $max_file_sec           = $::journald::params::max_file_sec,

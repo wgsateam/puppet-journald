@@ -1,9 +1,9 @@
 # Puppet managed. Do not modify this file
 #
 [Journal]
-<% if journald::storage_persistant { %>
+<% if journald::storage_persistent { %>
 # Enable persistant storage
-Storage=persistant
+Storage=persistent
 <% } %>
 <% if journald::forward_to_syslog { %>
 # Enable syslog forwarding

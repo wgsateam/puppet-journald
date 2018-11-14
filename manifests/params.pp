@@ -2,7 +2,7 @@
 #
 # @summary Default params for journald class
 class journald::params {
-  $storage_persistant     = true
+  $storage_persistent     = true
   $forward_to_syslog      = true
   $compress               = true
   $max_file_sec           = '1day'
