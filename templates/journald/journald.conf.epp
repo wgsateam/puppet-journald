@@ -1,17 +1,17 @@
 # Puppet managed. Do not modify this file
 #
 [Journal]
-<% if journald::storage_persistent { %>
+<% if $journald::storage_persistent { %>
 # Enable persistant storage
 Storage=persistent
 <% } %>
-<% if journald::forward_to_syslog { %>
+<% if $journald::forward_to_syslog { %>
 # Enable syslog forwarding
 ForwardToSyslog=yes
 <% } %>
-<% if journald::compress { %>
+<% if $journald::compress { %>
 # Enable compress
 Compress=yes
 <% } %>
 # Rotation interval. Defaults to 1 day.
-MaxFileSec=<%= journald::max_file_sec %>
+MaxFileSec=<%= $journald::max_file_sec %>
